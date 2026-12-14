@@ -1,2 +1,3 @@
-__pycache__/
+/books
 *.pyc
+__pycache__/
